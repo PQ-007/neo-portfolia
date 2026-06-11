@@ -1,0 +1,20 @@
+---
+title: "Building Fl4shc4rd — week 3 devlog"
+date: "2026-04-18"
+tags: ["devlog", "app"]
+readingTime: "7 min read"
+order: 2
+excerpt: "Implementing the SM-2 spaced repetition algorithm. Decisions on the data model, lessons from the first user tests, and what I'd do differently."
+---
+
+Week 3 of the diploma project. This week was all about the **SM-2 algorithm** — the spaced repetition scheduler at the heart of any flashcard app.
+
+## The data model
+
+Each card carries an *ease factor*, an *interval*, and a *repetition count*. After every review the scheduler updates these based on how well you recalled the card.
+
+## First user tests
+
+Two classmates tried an early build. The biggest surprise: people don't read instructions. The review flow had to be obvious without any onboarding.
+
+Next week: deck management UI.
